@@ -1,0 +1,501 @@
+Order_ID,Order_Date,Region,Category,Product,Quantity,Unit Price,Revenue,Customer Segment
+1,2023-01-01,North,Furniture,Laptop,2,170,340,Corporate
+2,2023-01-02,West,Furniture,Laptop,1,144,144,Home Office
+3,2023-01-03,South,Office Supplies,Chair,9,318,2862,Corporate
+4,2023-01-04,North,Technology,Printer,8,207,1656,Consumer
+5,2023-01-05,West,Technology,Chair,8,243,1944,Corporate
+6,2023-01-06,West,Office Supplies,Chair,1,330,330,Consumer
+7,2023-01-07,West,Office Supplies,Phone,5,477,2385,Home Office
+8,2023-01-08,West,Technology,Notebook,9,391,3519,Consumer
+9,2023-01-09,South,Furniture,Cabinet,1,455,455,Consumer
+10,2023-01-10,West,Office Supplies,Notebook,5,102,510,Consumer
+11,2023-01-11,South,Furniture,Notebook,6,299,1794,Consumer
+12,2023-01-12,East,Office Supplies,Chair,8,103,824,Home Office
+13,2023-01-13,North,Furniture,Phone,3,301,903,Corporate
+14,2023-01-14,West,Office Supplies,Laptop,5,333,1665,Home Office
+15,2023-01-15,East,Technology,Phone,8,217,1736,Home Office
+16,2023-01-16,North,Office Supplies,Cabinet,6,365,2190,Consumer
+17,2023-01-17,North,Technology,Notebook,1,321,321,Home Office
+18,2023-01-18,North,Furniture,Cabinet,5,387,1935,Consumer
+19,2023-01-19,East,Technology,Monitor,5,108,540,Corporate
+20,2023-01-20,South,Technology,Notebook,1,455,455,Consumer
+21,2023-01-21,East,Office Supplies,Cabinet,3,335,1005,Corporate
+22,2023-01-22,West,Office Supplies,Printer,6,448,2688,Home Office
+23,2023-01-23,West,Furniture,Notebook,6,174,1044,Consumer
+24,2023-01-24,East,Technology,Desk,4,140,560,Corporate
+25,2023-01-25,North,Furniture,Notebook,1,137,137,Home Office
+26,2023-01-26,South,Furniture,Notebook,1,447,447,Corporate
+27,2023-01-27,South,Furniture,Laptop,2,141,282,Consumer
+28,2023-01-28,South,Office Supplies,Monitor,3,436,1308,Corporate
+29,2023-01-29,South,Furniture,Cabinet,2,306,612,Corporate
+30,2023-01-30,North,Technology,Cabinet,1,162,162,Corporate
+31,2023-01-31,South,Furniture,Desk,2,347,694,Home Office
+32,2023-02-01,North,Office Supplies,Monitor,7,116,812,Corporate
+33,2023-02-02,West,Technology,Cabinet,4,209,836,Corporate
+34,2023-02-03,North,Furniture,Notebook,5,21,105,Corporate
+35,2023-02-04,West,Technology,Cabinet,4,451,1804,Corporate
+36,2023-02-05,South,Office Supplies,Notebook,7,400,2800,Consumer
+37,2023-02-06,East,Furniture,Desk,5,385,1925,Consumer
+38,2023-02-07,West,Furniture,Desk,3,138,414,Home Office
+39,2023-02-08,West,Furniture,Notebook,4,191,764,Corporate
+40,2023-02-09,North,Office Supplies,Chair,7,494,3458,Home Office
+41,2023-02-10,East,Technology,Monitor,4,35,140,Corporate
+42,2023-02-11,West,Furniture,Cabinet,4,344,1376,Consumer
+43,2023-02-12,North,Furniture,Printer,9,222,1998,Corporate
+44,2023-02-13,South,Furniture,Monitor,2,105,210,Home Office
+45,2023-02-14,West,Furniture,Laptop,4,187,748,Corporate
+46,2023-02-15,South,Technology,Printer,4,126,504,Consumer
+47,2023-02-16,West,Office Supplies,Phone,2,114,228,Home Office
+48,2023-02-17,West,Office Supplies,Printer,6,490,2940,Corporate
+49,2023-02-18,East,Technology,Printer,4,276,1104,Consumer
+50,2023-02-19,West,Furniture,Printer,7,101,707,Corporate
+51,2023-02-20,North,Technology,Monitor,5,206,1030,Consumer
+52,2023-02-21,South,Technology,Monitor,9,32,288,Home Office
+53,2023-02-22,South,Technology,Laptop,6,239,1434,Home Office
+54,2023-02-23,South,Technology,Laptop,8,319,2552,Corporate
+55,2023-02-24,West,Technology,Chair,2,458,916,Consumer
+56,2023-02-25,North,Technology,Printer,9,401,3609,Home Office
+57,2023-02-26,West,Office Supplies,Phone,3,451,1353,Corporate
+58,2023-02-27,East,Office Supplies,Phone,1,298,298,Corporate
+59,2023-02-28,North,Technology,Chair,1,307,307,Corporate
+60,2023-03-01,West,Technology,Printer,5,392,1960,Consumer
+61,2023-03-02,West,Technology,Printer,3,54,162,Corporate
+62,2023-03-03,East,Office Supplies,Printer,2,318,636,Consumer
+63,2023-03-04,West,Furniture,Laptop,3,344,1032,Corporate
+64,2023-03-05,East,Furniture,Notebook,3,398,1194,Consumer
+65,2023-03-06,West,Furniture,Laptop,4,338,1352,Corporate
+66,2023-03-07,North,Technology,Laptop,5,312,1560,Corporate
+67,2023-03-08,East,Furniture,Notebook,8,359,2872,Consumer
+68,2023-03-09,North,Technology,Notebook,6,192,1152,Home Office
+69,2023-03-10,North,Furniture,Cabinet,2,229,458,Home Office
+70,2023-03-11,North,Office Supplies,Monitor,4,260,1040,Home Office
+71,2023-03-12,South,Office Supplies,Phone,2,387,774,Consumer
+72,2023-03-13,South,Technology,Phone,1,218,218,Home Office
+73,2023-03-14,East,Furniture,Desk,2,282,564,Corporate
+74,2023-03-15,North,Furniture,Desk,5,452,2260,Consumer
+75,2023-03-16,North,Furniture,Monitor,1,413,413,Home Office
+76,2023-03-17,South,Furniture,Monitor,3,48,144,Corporate
+77,2023-03-18,West,Furniture,Notebook,2,97,194,Corporate
+78,2023-03-19,North,Office Supplies,Phone,4,204,816,Consumer
+79,2023-03-20,South,Technology,Printer,2,413,826,Home Office
+80,2023-03-21,East,Furniture,Desk,5,489,2445,Corporate
+81,2023-03-22,East,Office Supplies,Printer,8,342,2736,Home Office
+82,2023-03-23,West,Furniture,Chair,6,29,174,Corporate
+83,2023-03-24,North,Office Supplies,Laptop,7,130,910,Corporate
+84,2023-03-25,South,Technology,Phone,3,184,552,Consumer
+85,2023-03-26,South,Furniture,Chair,6,304,1824,Home Office
+86,2023-03-27,West,Furniture,Monitor,3,84,252,Corporate
+87,2023-03-28,South,Office Supplies,Laptop,3,478,1434,Home Office
+88,2023-03-29,South,Technology,Monitor,2,400,800,Home Office
+89,2023-03-30,West,Office Supplies,Desk,4,161,644,Home Office
+90,2023-03-31,East,Office Supplies,Notebook,9,255,2295,Consumer
+91,2023-04-01,West,Technology,Printer,4,22,88,Corporate
+92,2023-04-02,West,Furniture,Chair,1,441,441,Home Office
+93,2023-04-03,East,Furniture,Notebook,8,475,3800,Consumer
+94,2023-04-04,East,Office Supplies,Notebook,4,107,428,Home Office
+95,2023-04-05,West,Technology,Printer,9,242,2178,Consumer
+96,2023-04-06,North,Technology,Notebook,3,485,1455,Home Office
+97,2023-04-07,East,Furniture,Laptop,5,23,115,Home Office
+98,2023-04-08,West,Furniture,Laptop,4,131,524,Home Office
+99,2023-04-09,South,Office Supplies,Monitor,2,356,712,Consumer
+100,2023-04-10,North,Furniture,Cabinet,7,263,1841,Consumer
+101,2023-04-11,South,Technology,Printer,6,102,612,Corporate
+102,2023-04-12,East,Office Supplies,Phone,9,326,2934,Corporate
+103,2023-04-13,North,Office Supplies,Chair,5,465,2325,Consumer
+104,2023-04-14,West,Technology,Cabinet,4,486,1944,Corporate
+105,2023-04-15,North,Furniture,Laptop,7,48,336,Consumer
+106,2023-04-16,East,Furniture,Laptop,6,311,1866,Consumer
+107,2023-04-17,North,Technology,Cabinet,4,329,1316,Consumer
+108,2023-04-18,West,Furniture,Printer,8,302,2416,Corporate
+109,2023-04-19,West,Furniture,Cabinet,9,389,3501,Home Office
+110,2023-04-20,North,Office Supplies,Cabinet,9,379,3411,Corporate
+111,2023-04-21,West,Furniture,Desk,4,62,248,Home Office
+112,2023-04-22,North,Furniture,Chair,8,322,2576,Corporate
+113,2023-04-23,North,Technology,Chair,9,217,1953,Home Office
+114,2023-04-24,North,Technology,Notebook,6,48,288,Home Office
+115,2023-04-25,North,Technology,Laptop,8,147,1176,Consumer
+116,2023-04-26,East,Technology,Cabinet,3,191,573,Corporate
+117,2023-04-27,West,Technology,Cabinet,8,103,824,Home Office
+118,2023-04-28,North,Technology,Printer,9,82,738,Corporate
+119,2023-04-29,West,Office Supplies,Chair,1,350,350,Consumer
+120,2023-04-30,East,Furniture,Chair,8,222,1776,Consumer
+121,2023-05-01,West,Office Supplies,Laptop,5,157,785,Home Office
+122,2023-05-02,West,Furniture,Laptop,9,239,2151,Consumer
+123,2023-05-03,South,Technology,Monitor,5,247,1235,Corporate
+124,2023-05-04,South,Furniture,Notebook,5,351,1755,Consumer
+125,2023-05-05,South,Office Supplies,Printer,1,372,372,Consumer
+126,2023-05-06,North,Furniture,Notebook,5,186,930,Consumer
+127,2023-05-07,South,Furniture,Monitor,9,51,459,Consumer
+128,2023-05-08,South,Technology,Cabinet,1,263,263,Corporate
+129,2023-05-09,South,Office Supplies,Notebook,1,426,426,Corporate
+130,2023-05-10,West,Technology,Printer,5,402,2010,Home Office
+131,2023-05-11,North,Technology,Monitor,8,367,2936,Consumer
+132,2023-05-12,West,Technology,Monitor,4,333,1332,Home Office
+133,2023-05-13,South,Furniture,Chair,8,41,328,Home Office
+134,2023-05-14,East,Furniture,Cabinet,8,245,1960,Corporate
+135,2023-05-15,North,Office Supplies,Cabinet,3,337,1011,Consumer
+136,2023-05-16,South,Furniture,Desk,3,317,951,Consumer
+137,2023-05-17,East,Furniture,Laptop,2,391,782,Corporate
+138,2023-05-18,North,Office Supplies,Cabinet,8,383,3064,Corporate
+139,2023-05-19,East,Technology,Cabinet,1,375,375,Corporate
+140,2023-05-20,North,Office Supplies,Notebook,8,189,1512,Consumer
+141,2023-05-21,South,Office Supplies,Laptop,6,270,1620,Home Office
+142,2023-05-22,West,Furniture,Phone,8,171,1368,Home Office
+143,2023-05-23,East,Office Supplies,Desk,2,273,546,Consumer
+144,2023-05-24,East,Office Supplies,Cabinet,2,252,504,Home Office
+145,2023-05-25,South,Furniture,Printer,3,328,984,Consumer
+146,2023-05-26,North,Office Supplies,Notebook,5,299,1495,Consumer
+147,2023-05-27,West,Technology,Desk,2,142,284,Corporate
+148,2023-05-28,South,Furniture,Laptop,5,348,1740,Consumer
+149,2023-05-29,South,Technology,Desk,6,61,366,Corporate
+150,2023-05-30,West,Office Supplies,Printer,9,257,2313,Corporate
+151,2023-05-31,North,Technology,Notebook,3,336,1008,Home Office
+152,2023-06-01,East,Technology,Notebook,2,323,646,Corporate
+153,2023-06-02,East,Furniture,Phone,7,163,1141,Home Office
+154,2023-06-03,West,Technology,Chair,4,56,224,Consumer
+155,2023-06-04,East,Technology,Printer,1,469,469,Home Office
+156,2023-06-05,West,Technology,Monitor,4,114,456,Home Office
+157,2023-06-06,West,Office Supplies,Phone,6,318,1908,Home Office
+158,2023-06-07,West,Furniture,Printer,2,274,548,Consumer
+159,2023-06-08,East,Technology,Printer,4,20,80,Consumer
+160,2023-06-09,South,Technology,Notebook,8,487,3896,Corporate
+161,2023-06-10,East,Furniture,Monitor,2,410,820,Consumer
+162,2023-06-11,East,Technology,Laptop,2,241,482,Corporate
+163,2023-06-12,West,Office Supplies,Chair,8,87,696,Consumer
+164,2023-06-13,East,Furniture,Cabinet,5,307,1535,Home Office
+165,2023-06-14,West,Technology,Phone,3,305,915,Corporate
+166,2023-06-15,West,Office Supplies,Desk,1,36,36,Consumer
+167,2023-06-16,East,Technology,Chair,4,471,1884,Consumer
+168,2023-06-17,East,Office Supplies,Cabinet,3,302,906,Consumer
+169,2023-06-18,West,Technology,Phone,5,282,1410,Home Office
+170,2023-06-19,North,Office Supplies,Chair,1,253,253,Corporate
+171,2023-06-20,South,Technology,Laptop,1,287,287,Corporate
+172,2023-06-21,East,Office Supplies,Notebook,4,357,1428,Corporate
+173,2023-06-22,West,Office Supplies,Desk,9,331,2979,Consumer
+174,2023-06-23,East,Office Supplies,Monitor,4,401,1604,Corporate
+175,2023-06-24,South,Office Supplies,Monitor,1,319,319,Corporate
+176,2023-06-25,East,Furniture,Printer,5,343,1715,Consumer
+177,2023-06-26,South,Office Supplies,Monitor,5,40,200,Consumer
+178,2023-06-27,North,Office Supplies,Printer,1,495,495,Consumer
+179,2023-06-28,East,Office Supplies,Phone,3,139,417,Consumer
+180,2023-06-29,East,Office Supplies,Chair,6,496,2976,Home Office
+181,2023-06-30,West,Furniture,Desk,6,290,1740,Home Office
+182,2023-07-01,North,Technology,Notebook,9,290,2610,Corporate
+183,2023-07-02,West,Furniture,Cabinet,3,100,300,Home Office
+184,2023-07-03,East,Office Supplies,Desk,8,467,3736,Consumer
+185,2023-07-04,West,Furniture,Printer,4,393,1572,Home Office
+186,2023-07-05,North,Furniture,Phone,7,250,1750,Consumer
+187,2023-07-06,North,Office Supplies,Desk,2,63,126,Home Office
+188,2023-07-07,East,Technology,Desk,1,175,175,Consumer
+189,2023-07-08,North,Office Supplies,Chair,3,378,1134,Corporate
+190,2023-07-09,East,Office Supplies,Chair,3,235,705,Corporate
+191,2023-07-10,West,Technology,Printer,6,424,2544,Home Office
+192,2023-07-11,East,Technology,Chair,6,43,258,Consumer
+193,2023-07-12,East,Office Supplies,Phone,2,310,620,Corporate
+194,2023-07-13,West,Technology,Printer,3,308,924,Consumer
+195,2023-07-14,North,Office Supplies,Cabinet,9,341,3069,Home Office
+196,2023-07-15,North,Technology,Phone,8,298,2384,Consumer
+197,2023-07-16,North,Office Supplies,Phone,4,297,1188,Consumer
+198,2023-07-17,South,Furniture,Cabinet,8,461,3688,Home Office
+199,2023-07-18,East,Technology,Desk,4,88,352,Corporate
+200,2023-07-19,North,Technology,Monitor,2,321,642,Home Office
+201,2023-07-20,South,Office Supplies,Desk,1,443,443,Consumer
+202,2023-07-21,East,Office Supplies,Chair,2,300,600,Home Office
+203,2023-07-22,West,Furniture,Notebook,1,362,362,Home Office
+204,2023-07-23,East,Office Supplies,Monitor,9,293,2637,Consumer
+205,2023-07-24,East,Technology,Laptop,9,456,4104,Home Office
+206,2023-07-25,West,Office Supplies,Monitor,6,494,2964,Corporate
+207,2023-07-26,South,Furniture,Chair,4,156,624,Corporate
+208,2023-07-27,North,Technology,Chair,4,281,1124,Home Office
+209,2023-07-28,North,Office Supplies,Chair,2,245,490,Consumer
+210,2023-07-29,North,Furniture,Cabinet,1,362,362,Home Office
+211,2023-07-30,West,Office Supplies,Printer,7,270,1890,Home Office
+212,2023-07-31,West,Technology,Notebook,2,102,204,Corporate
+213,2023-08-01,North,Office Supplies,Chair,7,286,2002,Corporate
+214,2023-08-02,East,Technology,Laptop,6,82,492,Consumer
+215,2023-08-03,East,Furniture,Printer,8,49,392,Consumer
+216,2023-08-04,North,Furniture,Notebook,1,159,159,Consumer
+217,2023-08-05,North,Technology,Monitor,2,178,356,Home Office
+218,2023-08-06,West,Furniture,Laptop,5,347,1735,Home Office
+219,2023-08-07,North,Office Supplies,Cabinet,6,78,468,Home Office
+220,2023-08-08,South,Furniture,Desk,2,498,996,Home Office
+221,2023-08-09,East,Technology,Monitor,7,62,434,Consumer
+222,2023-08-10,North,Office Supplies,Desk,6,489,2934,Consumer
+223,2023-08-11,North,Furniture,Notebook,5,347,1735,Consumer
+224,2023-08-12,West,Office Supplies,Desk,5,173,865,Home Office
+225,2023-08-13,South,Furniture,Printer,5,330,1650,Home Office
+226,2023-08-14,West,Furniture,Desk,8,138,1104,Consumer
+227,2023-08-15,North,Technology,Printer,3,359,1077,Corporate
+228,2023-08-16,East,Furniture,Chair,3,45,135,Consumer
+229,2023-08-17,South,Technology,Cabinet,7,193,1351,Home Office
+230,2023-08-18,South,Furniture,Cabinet,6,397,2382,Home Office
+231,2023-08-19,South,Office Supplies,Notebook,4,151,604,Consumer
+232,2023-08-20,West,Furniture,Monitor,1,392,392,Corporate
+233,2023-08-21,North,Office Supplies,Phone,9,488,4392,Corporate
+234,2023-08-22,North,Technology,Cabinet,9,359,3231,Home Office
+235,2023-08-23,North,Furniture,Notebook,2,269,538,Home Office
+236,2023-08-24,South,Office Supplies,Cabinet,9,57,513,Home Office
+237,2023-08-25,South,Furniture,Monitor,8,181,1448,Consumer
+238,2023-08-26,East,Office Supplies,Notebook,6,464,2784,Home Office
+239,2023-08-27,South,Furniture,Chair,8,384,3072,Home Office
+240,2023-08-28,North,Office Supplies,Monitor,5,237,1185,Home Office
+241,2023-08-29,North,Office Supplies,Printer,1,27,27,Corporate
+242,2023-08-30,South,Furniture,Cabinet,8,464,3712,Corporate
+243,2023-08-31,East,Furniture,Chair,3,185,555,Home Office
+244,2023-09-01,South,Office Supplies,Monitor,4,104,416,Corporate
+245,2023-09-02,South,Technology,Monitor,6,374,2244,Corporate
+246,2023-09-03,West,Technology,Printer,5,292,1460,Corporate
+247,2023-09-04,South,Technology,Desk,1,193,193,Corporate
+248,2023-09-05,North,Technology,Cabinet,5,187,935,Consumer
+249,2023-09-06,North,Furniture,Laptop,6,53,318,Corporate
+250,2023-09-07,North,Office Supplies,Monitor,9,373,3357,Corporate
+251,2023-09-08,West,Technology,Phone,2,341,682,Corporate
+252,2023-09-09,West,Technology,Laptop,5,221,1105,Corporate
+253,2023-09-10,South,Technology,Phone,9,107,963,Consumer
+254,2023-09-11,East,Technology,Printer,1,344,344,Consumer
+255,2023-09-12,South,Office Supplies,Monitor,2,300,600,Home Office
+256,2023-09-13,West,Furniture,Notebook,2,26,52,Corporate
+257,2023-09-14,South,Office Supplies,Chair,9,373,3357,Corporate
+258,2023-09-15,West,Technology,Printer,5,390,1950,Home Office
+259,2023-09-16,North,Technology,Notebook,1,275,275,Consumer
+260,2023-09-17,North,Technology,Monitor,4,80,320,Home Office
+261,2023-09-18,West,Technology,Notebook,1,236,236,Consumer
+262,2023-09-19,South,Office Supplies,Desk,8,81,648,Home Office
+263,2023-09-20,East,Furniture,Chair,1,207,207,Home Office
+264,2023-09-21,North,Technology,Phone,9,141,1269,Corporate
+265,2023-09-22,East,Office Supplies,Monitor,2,478,956,Home Office
+266,2023-09-23,West,Technology,Printer,3,305,915,Consumer
+267,2023-09-24,West,Technology,Cabinet,9,259,2331,Consumer
+268,2023-09-25,East,Technology,Printer,6,48,288,Home Office
+269,2023-09-26,West,Office Supplies,Notebook,9,172,1548,Consumer
+270,2023-09-27,South,Furniture,Monitor,3,407,1221,Home Office
+271,2023-09-28,South,Office Supplies,Chair,2,486,972,Corporate
+272,2023-09-29,South,Office Supplies,Monitor,4,169,676,Corporate
+273,2023-09-30,West,Office Supplies,Laptop,6,282,1692,Corporate
+274,2023-10-01,East,Office Supplies,Phone,1,104,104,Corporate
+275,2023-10-02,North,Office Supplies,Monitor,3,297,891,Home Office
+276,2023-10-03,North,Furniture,Cabinet,6,139,834,Consumer
+277,2023-10-04,South,Technology,Cabinet,9,303,2727,Home Office
+278,2023-10-05,North,Technology,Monitor,7,430,3010,Consumer
+279,2023-10-06,West,Office Supplies,Chair,3,493,1479,Home Office
+280,2023-10-07,East,Office Supplies,Desk,8,468,3744,Consumer
+281,2023-10-08,West,Office Supplies,Printer,8,386,3088,Consumer
+282,2023-10-09,West,Technology,Phone,2,407,814,Home Office
+283,2023-10-10,East,Technology,Laptop,9,329,2961,Corporate
+284,2023-10-11,North,Technology,Printer,5,313,1565,Home Office
+285,2023-10-12,East,Office Supplies,Laptop,4,27,108,Corporate
+286,2023-10-13,West,Office Supplies,Chair,4,396,1584,Home Office
+287,2023-10-14,East,Technology,Laptop,3,356,1068,Consumer
+288,2023-10-15,East,Office Supplies,Desk,1,479,479,Corporate
+289,2023-10-16,South,Furniture,Monitor,5,159,795,Consumer
+290,2023-10-17,South,Technology,Phone,7,406,2842,Consumer
+291,2023-10-18,West,Technology,Printer,5,330,1650,Consumer
+292,2023-10-19,West,Office Supplies,Monitor,4,25,100,Home Office
+293,2023-10-20,North,Furniture,Chair,3,293,879,Consumer
+294,2023-10-21,West,Technology,Cabinet,4,270,1080,Home Office
+295,2023-10-22,North,Furniture,Cabinet,2,401,802,Corporate
+296,2023-10-23,North,Furniture,Monitor,2,98,196,Consumer
+297,2023-10-24,East,Office Supplies,Desk,3,409,1227,Corporate
+298,2023-10-25,East,Technology,Laptop,8,354,2832,Corporate
+299,2023-10-26,West,Furniture,Printer,3,101,303,Home Office
+300,2023-10-27,South,Technology,Phone,8,253,2024,Corporate
+301,2023-10-28,South,Office Supplies,Desk,1,130,130,Home Office
+302,2023-10-29,North,Technology,Printer,2,128,256,Home Office
+303,2023-10-30,West,Office Supplies,Notebook,9,50,450,Corporate
+304,2023-10-31,North,Technology,Cabinet,1,374,374,Corporate
+305,2023-11-01,East,Technology,Chair,6,279,1674,Corporate
+306,2023-11-02,West,Office Supplies,Phone,3,148,444,Home Office
+307,2023-11-03,West,Furniture,Monitor,9,369,3321,Home Office
+308,2023-11-04,South,Furniture,Chair,1,320,320,Corporate
+309,2023-11-05,West,Technology,Cabinet,5,192,960,Home Office
+310,2023-11-06,South,Technology,Monitor,1,256,256,Corporate
+311,2023-11-07,West,Technology,Desk,4,403,1612,Home Office
+312,2023-11-08,East,Furniture,Printer,9,135,1215,Home Office
+313,2023-11-09,North,Office Supplies,Desk,2,465,930,Consumer
+314,2023-11-10,South,Office Supplies,Chair,7,274,1918,Consumer
+315,2023-11-11,South,Office Supplies,Notebook,5,20,100,Corporate
+316,2023-11-12,West,Furniture,Laptop,7,293,2051,Consumer
+317,2023-11-13,West,Office Supplies,Chair,7,433,3031,Home Office
+318,2023-11-14,West,Furniture,Laptop,5,111,555,Corporate
+319,2023-11-15,South,Technology,Chair,8,438,3504,Consumer
+320,2023-11-16,South,Office Supplies,Chair,3,248,744,Corporate
+321,2023-11-17,South,Office Supplies,Phone,9,207,1863,Corporate
+322,2023-11-18,West,Furniture,Notebook,1,41,41,Home Office
+323,2023-11-19,West,Technology,Laptop,9,83,747,Consumer
+324,2023-11-20,East,Office Supplies,Laptop,7,242,1694,Home Office
+325,2023-11-21,East,Furniture,Printer,3,121,363,Corporate
+326,2023-11-22,East,Furniture,Desk,7,165,1155,Corporate
+327,2023-11-23,North,Office Supplies,Monitor,6,58,348,Corporate
+328,2023-11-24,West,Technology,Desk,4,227,908,Consumer
+329,2023-11-25,West,Office Supplies,Laptop,8,405,3240,Home Office
+330,2023-11-26,South,Furniture,Cabinet,9,163,1467,Home Office
+331,2023-11-27,East,Furniture,Phone,4,234,936,Consumer
+332,2023-11-28,West,Furniture,Cabinet,9,257,2313,Home Office
+333,2023-11-29,South,Technology,Notebook,9,37,333,Home Office
+334,2023-11-30,West,Furniture,Laptop,5,256,1280,Corporate
+335,2023-12-01,West,Technology,Printer,5,457,2285,Corporate
+336,2023-12-02,South,Furniture,Cabinet,2,426,852,Corporate
+337,2023-12-03,South,Technology,Cabinet,1,481,481,Consumer
+338,2023-12-04,South,Office Supplies,Monitor,8,134,1072,Corporate
+339,2023-12-05,North,Technology,Cabinet,7,195,1365,Home Office
+340,2023-12-06,East,Office Supplies,Monitor,3,214,642,Consumer
+341,2023-12-07,East,Technology,Chair,2,287,574,Home Office
+342,2023-12-08,North,Office Supplies,Phone,1,413,413,Consumer
+343,2023-12-09,South,Technology,Printer,7,316,2212,Home Office
+344,2023-12-10,South,Office Supplies,Desk,2,458,916,Consumer
+345,2023-12-11,North,Furniture,Phone,7,455,3185,Home Office
+346,2023-12-12,West,Office Supplies,Chair,8,67,536,Corporate
+347,2023-12-13,North,Technology,Laptop,2,280,560,Consumer
+348,2023-12-14,North,Furniture,Notebook,6,414,2484,Home Office
+349,2023-12-15,West,Furniture,Printer,3,274,822,Home Office
+350,2023-12-16,East,Office Supplies,Notebook,1,154,154,Home Office
+351,2023-12-17,South,Office Supplies,Monitor,3,394,1182,Home Office
+352,2023-12-18,East,Furniture,Laptop,7,448,3136,Corporate
+353,2023-12-19,South,Office Supplies,Laptop,7,348,2436,Corporate
+354,2023-12-20,East,Furniture,Chair,4,412,1648,Consumer
+355,2023-12-21,North,Furniture,Desk,6,220,1320,Consumer
+356,2023-12-22,East,Office Supplies,Laptop,5,249,1245,Home Office
+357,2023-12-23,North,Office Supplies,Monitor,8,38,304,Consumer
+358,2023-12-24,South,Technology,Monitor,4,22,88,Home Office
+359,2023-12-25,South,Office Supplies,Desk,3,217,651,Consumer
+360,2023-12-26,South,Furniture,Desk,7,241,1687,Consumer
+361,2023-12-27,North,Furniture,Chair,2,249,498,Home Office
+362,2023-12-28,West,Technology,Notebook,6,120,720,Corporate
+363,2023-12-29,North,Technology,Cabinet,2,382,764,Home Office
+364,2023-12-30,West,Furniture,Cabinet,4,177,708,Corporate
+365,2023-12-31,North,Technology,Phone,2,175,350,Consumer
+366,2024-01-01,North,Furniture,Cabinet,1,165,165,Corporate
+367,2024-01-02,North,Office Supplies,Monitor,8,462,3696,Home Office
+368,2024-01-03,North,Furniture,Laptop,4,415,1660,Consumer
+369,2024-01-04,South,Technology,Chair,7,325,2275,Corporate
+370,2024-01-05,West,Office Supplies,Desk,5,348,1740,Corporate
+371,2024-01-06,West,Furniture,Laptop,5,364,1820,Home Office
+372,2024-01-07,North,Furniture,Phone,4,23,92,Consumer
+373,2024-01-08,West,Technology,Printer,6,132,792,Consumer
+374,2024-01-09,East,Technology,Desk,5,31,155,Corporate
+375,2024-01-10,East,Furniture,Notebook,5,333,1665,Corporate
+376,2024-01-11,South,Office Supplies,Notebook,1,454,454,Corporate
+377,2024-01-12,South,Technology,Phone,1,163,163,Consumer
+378,2024-01-13,South,Office Supplies,Cabinet,6,461,2766,Corporate
+379,2024-01-14,East,Technology,Cabinet,1,151,151,Corporate
+380,2024-01-15,South,Office Supplies,Phone,7,394,2758,Consumer
+381,2024-01-16,South,Furniture,Monitor,4,464,1856,Consumer
+382,2024-01-17,North,Office Supplies,Printer,9,443,3987,Home Office
+383,2024-01-18,South,Furniture,Monitor,7,489,3423,Consumer
+384,2024-01-19,East,Office Supplies,Phone,3,177,531,Consumer
+385,2024-01-20,South,Furniture,Cabinet,2,457,914,Home Office
+386,2024-01-21,South,Furniture,Printer,8,87,696,Consumer
+387,2024-01-22,North,Office Supplies,Cabinet,8,76,608,Home Office
+388,2024-01-23,North,Technology,Monitor,7,223,1561,Consumer
+389,2024-01-24,South,Furniture,Printer,8,395,3160,Home Office
+390,2024-01-25,South,Office Supplies,Notebook,6,99,594,Corporate
+391,2024-01-26,East,Furniture,Printer,9,321,2889,Corporate
+392,2024-01-27,West,Furniture,Cabinet,9,110,990,Corporate
+393,2024-01-28,West,Office Supplies,Notebook,2,99,198,Home Office
+394,2024-01-29,South,Furniture,Desk,5,245,1225,Corporate
+395,2024-01-30,West,Technology,Phone,7,31,217,Consumer
+396,2024-01-31,West,Office Supplies,Phone,5,153,765,Home Office
+397,2024-02-01,West,Furniture,Chair,3,434,1302,Consumer
+398,2024-02-02,East,Office Supplies,Chair,8,206,1648,Consumer
+399,2024-02-03,East,Office Supplies,Chair,9,88,792,Consumer
+400,2024-02-04,South,Technology,Cabinet,6,335,2010,Home Office
+401,2024-02-05,East,Office Supplies,Chair,8,52,416,Consumer
+402,2024-02-06,West,Office Supplies,Laptop,7,313,2191,Corporate
+403,2024-02-07,East,Office Supplies,Chair,4,191,764,Home Office
+404,2024-02-08,North,Office Supplies,Desk,4,145,580,Corporate
+405,2024-02-09,West,Office Supplies,Laptop,8,336,2688,Home Office
+406,2024-02-10,West,Furniture,Desk,3,65,195,Consumer
+407,2024-02-11,South,Office Supplies,Cabinet,9,305,2745,Corporate
+408,2024-02-12,South,Furniture,Chair,2,270,540,Home Office
+409,2024-02-13,South,Furniture,Phone,4,175,700,Consumer
+410,2024-02-14,East,Technology,Notebook,3,251,753,Consumer
+411,2024-02-15,South,Technology,Laptop,2,303,606,Home Office
+412,2024-02-16,South,Office Supplies,Notebook,8,49,392,Home Office
+413,2024-02-17,South,Technology,Phone,9,146,1314,Home Office
+414,2024-02-18,East,Furniture,Notebook,8,92,736,Home Office
+415,2024-02-19,North,Office Supplies,Cabinet,6,95,570,Corporate
+416,2024-02-20,West,Technology,Desk,8,117,936,Home Office
+417,2024-02-21,South,Furniture,Desk,8,226,1808,Consumer
+418,2024-02-22,North,Technology,Laptop,2,58,116,Corporate
+419,2024-02-23,West,Office Supplies,Notebook,6,287,1722,Consumer
+420,2024-02-24,South,Technology,Notebook,7,478,3346,Consumer
+421,2024-02-25,South,Office Supplies,Printer,6,266,1596,Home Office
+422,2024-02-26,East,Office Supplies,Desk,9,365,3285,Corporate
+423,2024-02-27,North,Technology,Printer,9,52,468,Home Office
+424,2024-02-28,East,Office Supplies,Laptop,2,198,396,Consumer
+425,2024-02-29,West,Office Supplies,Desk,6,60,360,Home Office
+426,2024-03-01,North,Office Supplies,Cabinet,3,218,654,Home Office
+427,2024-03-02,East,Office Supplies,Phone,6,306,1836,Home Office
+428,2024-03-03,North,Technology,Monitor,2,170,340,Home Office
+429,2024-03-04,East,Office Supplies,Chair,9,143,1287,Home Office
+430,2024-03-05,North,Office Supplies,Chair,2,95,190,Home Office
+431,2024-03-06,North,Office Supplies,Cabinet,8,311,2488,Corporate
+432,2024-03-07,West,Office Supplies,Monitor,9,488,4392,Home Office
+433,2024-03-08,West,Furniture,Monitor,6,472,2832,Corporate
+434,2024-03-09,West,Technology,Laptop,1,83,83,Home Office
+435,2024-03-10,North,Technology,Cabinet,2,280,560,Corporate
+436,2024-03-11,North,Furniture,Desk,6,197,1182,Consumer
+437,2024-03-12,West,Technology,Phone,2,392,784,Corporate
+438,2024-03-13,South,Furniture,Chair,5,177,885,Corporate
+439,2024-03-14,West,Technology,Monitor,9,211,1899,Consumer
+440,2024-03-15,East,Technology,Printer,3,337,1011,Home Office
+441,2024-03-16,West,Office Supplies,Notebook,9,111,999,Home Office
+442,2024-03-17,North,Furniture,Cabinet,4,131,524,Corporate
+443,2024-03-18,West,Furniture,Printer,4,231,924,Home Office
+444,2024-03-19,North,Technology,Notebook,8,380,3040,Home Office
+445,2024-03-20,West,Furniture,Monitor,5,110,550,Consumer
+446,2024-03-21,West,Office Supplies,Notebook,9,46,414,Home Office
+447,2024-03-22,South,Technology,Monitor,4,93,372,Home Office
+448,2024-03-23,East,Technology,Desk,4,454,1816,Corporate
+449,2024-03-24,South,Office Supplies,Printer,2,243,486,Home Office
+450,2024-03-25,North,Furniture,Phone,8,370,2960,Home Office
+451,2024-03-26,North,Furniture,Cabinet,6,293,1758,Corporate
+452,2024-03-27,West,Technology,Monitor,6,219,1314,Corporate
+453,2024-03-28,North,Technology,Phone,8,332,2656,Corporate
+454,2024-03-29,West,Office Supplies,Chair,8,311,2488,Home Office
+455,2024-03-30,North,Furniture,Cabinet,4,221,884,Home Office
+456,2024-03-31,North,Furniture,Laptop,3,240,720,Home Office
+457,2024-04-01,South,Furniture,Laptop,2,323,646,Home Office
+458,2024-04-02,North,Office Supplies,Chair,3,68,204,Home Office
+459,2024-04-03,East,Office Supplies,Laptop,6,395,2370,Home Office
+460,2024-04-04,East,Technology,Monitor,9,475,4275,Corporate
+461,2024-04-05,East,Technology,Printer,9,137,1233,Corporate
+462,2024-04-06,North,Technology,Notebook,9,87,783,Home Office
+463,2024-04-07,North,Technology,Desk,3,143,429,Consumer
+464,2024-04-08,East,Furniture,Cabinet,3,219,657,Corporate
+465,2024-04-09,North,Furniture,Laptop,9,338,3042,Home Office
+466,2024-04-10,East,Furniture,Chair,5,476,2380,Corporate
+467,2024-04-11,West,Furniture,Desk,2,313,626,Consumer
+468,2024-04-12,East,Office Supplies,Chair,2,25,50,Corporate
+469,2024-04-13,West,Office Supplies,Monitor,1,117,117,Corporate
+470,2024-04-14,West,Furniture,Cabinet,3,75,225,Corporate
+471,2024-04-15,North,Technology,Chair,2,496,992,Corporate
+472,2024-04-16,South,Furniture,Printer,8,450,3600,Home Office
+473,2024-04-17,South,Technology,Monitor,1,58,58,Consumer
+474,2024-04-18,South,Office Supplies,Cabinet,3,69,207,Home Office
+475,2024-04-19,North,Office Supplies,Laptop,4,284,1136,Corporate
+476,2024-04-20,North,Technology,Desk,5,142,710,Corporate
+477,2024-04-21,West,Furniture,Phone,4,213,852,Corporate
+478,2024-04-22,West,Furniture,Printer,1,342,342,Consumer
+479,2024-04-23,South,Technology,Desk,1,82,82,Consumer
+480,2024-04-24,West,Furniture,Phone,7,36,252,Home Office
+481,2024-04-25,North,Furniture,Notebook,5,209,1045,Corporate
+482,2024-04-26,West,Office Supplies,Laptop,4,214,856,Consumer
+483,2024-04-27,North,Technology,Chair,4,287,1148,Corporate
+484,2024-04-28,South,Furniture,Cabinet,2,435,870,Home Office
+485,2024-04-29,East,Office Supplies,Notebook,1,414,414,Home Office
+486,2024-04-30,East,Furniture,Printer,8,40,320,Consumer
+487,2024-05-01,North,Furniture,Printer,9,120,1080,Home Office
+488,2024-05-02,East,Technology,Cabinet,7,290,2030,Consumer
+489,2024-05-03,South,Furniture,Monitor,3,140,420,Corporate
+490,2024-05-04,West,Office Supplies,Monitor,9,72,648,Consumer
+491,2024-05-05,West,Furniture,Notebook,9,475,4275,Home Office
+492,2024-05-06,West,Technology,Monitor,7,177,1239,Corporate
+493,2024-05-07,South,Furniture,Notebook,5,409,2045,Home Office
+494,2024-05-08,East,Furniture,Cabinet,2,290,580,Corporate
+495,2024-05-09,South,Technology,Laptop,9,134,1206,Corporate
+496,2024-05-10,East,Furniture,Laptop,6,258,1548,Corporate
+497,2024-05-11,West,Furniture,Printer,5,483,2415,Corporate
+498,2024-05-12,East,Technology,Phone,4,327,1308,Home Office
+499,2024-05-13,South,Furniture,Cabinet,6,52,312,Consumer
+500,2024-05-14,East,Office Supplies,Desk,8,427,3416,Corporate
